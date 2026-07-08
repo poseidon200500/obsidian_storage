@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "",
+  "search": "cors",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": true,
@@ -34,13 +34,6 @@
         "a": 1,
         "rgb": 16362338
       }
-    },
-    {
-      "query": "tag:#daily  ",
-      "color": {
-        "a": 1,
-        "rgb": 6080726
-      }
     }
   ],
   "collapse-display": true,
@@ -53,6 +46,6 @@
   "repelStrength": 15.7068607068607,
   "linkStrength": 1,
   "linkDistance": 150,
-  "scale": 0.08317427835927302,
-  "close": true
+  "scale": 0.3823010968769962,
+  "close": false
 }

@@ -1,0 +1,5 @@
+processName:EpicGamesLauncher.exe
+
+processName:EpicOnlineServicesUserHelper.exe
+
+processName:EpicWebHelper.exe
