@@ -1,6 +1,6 @@
 {
   "collapse-filter": false,
-  "search": "cors",
+  "search": "",
   "showTags": false,
   "showAttachments": false,
   "hideUnresolved": true,
@@ -42,10 +42,10 @@
   "nodeSizeMultiplier": 1,
   "lineSizeMultiplier": 1,
   "collapse-forces": false,
-  "centerStrength": 0.257276507276507,
-  "repelStrength": 15.7068607068607,
+  "centerStrength": 0.366943866943867,
+  "repelStrength": 13.3264033264033,
   "linkStrength": 1,
   "linkDistance": 150,
-  "scale": 0.3823010968769962,
-  "close": false
+  "scale": 1.0534979423868227,
+  "close": true
 }
